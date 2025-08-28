@@ -1,0 +1,50 @@
+.sectionTwo {
+  background-color: white;
+  margin-bottom: 50px;
+  .cart {
+    margin-top: 100px;
+    img {
+      width: 122px;
+      height: 160px;
+      margin-bottom: -100px;
+      z-index: 1;
+    }
+    .content {
+      width: 350px;
+      height: 204px;
+      opacity: 1;
+      top: 80px;
+      border-radius: 8px;
+      background: #f1f1f1;
+      p {
+        margin-top: 116px;
+        font-family: Manrope;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 1.29px;
+        text-align: center;
+        text-transform: uppercase;
+      }
+      .shop {
+        cursor: pointer;
+        span {
+          font-family: Manrope;
+          font-weight: 700;
+          font-size: 13px;
+          line-height: 100%;
+          letter-spacing: 1px;
+          text-transform: uppercase;
+        }
+        svg {
+          color: #d87d4a;
+        }
+      }
+    }
+    &:hover{
+      .content{
+         background-color:  #34323242;
+      }
+    }
+  }
+}

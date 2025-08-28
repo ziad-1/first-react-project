@@ -1,0 +1,57 @@
+.hero {
+  .leftSection {
+    margin-top: 128px;
+    .first {
+      font-family: Manrope;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 100%;
+      letter-spacing: 10px;
+      text-transform: uppercase;
+    }
+    .second {
+      font-family: Manrope;
+      font-weight: 700;
+      font-size: 56px;
+      line-height: 58px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+    .third {
+      font-family: Manrope;
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 25px;
+      letter-spacing: 0px;
+      color: #ffffff;
+    }
+    button{
+        font-family: Manrope;
+        font-weight: 700;
+        font-size: 13px;
+        line-height: 100%;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        background: #D87D4A;
+        color:#FFFFFF;
+        padding: 15px 30px;
+        border: none;
+        &:hover{
+            background-color: #fbaf85;
+        }
+    }
+  }
+  .rightSection {
+    img {
+      width: 700px;
+      height: 700px;
+    }
+  }
+}
+.heroSection{
+  background: #0E0E0E;
+}
+.mainHeader{
+  background: #0E0E0E;
+}
