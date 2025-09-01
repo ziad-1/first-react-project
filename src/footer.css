@@ -1,0 +1,52 @@
+.footer {
+  height: 365px;
+  background-color: #101010;
+  .container {
+    .upper {
+      padding-top: 75px;
+      h4 {
+        color: white;
+      }
+      nav {
+        gap: 34px;
+        a {
+          font-family: Manrope;
+          font-weight: 700;
+          font-size: 13px;
+          line-height: 25px;
+          letter-spacing: 2px;
+          text-transform: uppercase;
+          color: #ffffff;
+          text-decoration: none;
+        }
+      }
+    }
+    .midle {
+      margin-top: 35px;
+      .left {
+        p {
+          font-family: Manrope;
+          font-weight: 400;
+          font-size: 15px;
+          line-height: 25px;
+          letter-spacing: 0px;
+          color: #ffffff57;
+        }
+      }
+      .right{
+        margin-top: 50px;
+        padding-left: 480px;
+        svg{
+            color: white;
+            cursor: pointer;
+        }
+      }
+    }
+    .down{
+        margin-top: 56px;
+        p{
+            color: #ffffff57;
+        }
+    }
+  }
+}

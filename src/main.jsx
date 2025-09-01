@@ -7,11 +7,21 @@ import App from "./App.jsx";
 import MainHeader from "./MainHeader.jsx";
 import HeroSection from "./HeroSection.jsx";
 import SectionTwo from "./SectionTwo.jsx";
+import SectionThree from "./SectionThree.jsx";
+import SectionFour from "./SectionFour.jsx";
+import SectionFive from "./SectionFive.jsx";
+import SectionSix from "./SectionSix.jsx";
+import Footer from "./Footer.jsx";
 
 createRoot(document.getElementById("root")).render(
   <div className="App">
-    <MainHeader/>
-    <HeroSection/>
-    <SectionTwo/>
+    <MainHeader />
+    <HeroSection />
+    <SectionTwo />
+    <SectionThree />
+    <SectionFour />
+    <SectionFive />
+    <SectionSix />
+    <Footer />
   </div>
 );
